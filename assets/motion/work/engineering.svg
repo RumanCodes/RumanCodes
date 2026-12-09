@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+  <title id="title">Engineering agents</title>
+  <style>
+    .card-icon {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: accent 6.5s ease-in-out .34s infinite;
+    }
+
+    @keyframes accent {
+      0%, 20%, 100% { transform: none; }
+      10% { transform: translateY(-3px) scale(1.13); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#302647"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#D3B8FF" stroke-opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="4" width="404" height="140" rx="15" fill="url(#surface)" stroke="#D3B8FF" stroke-opacity=".54"/>
+  <path d="M284 22h99v106h-99z" fill="url(#grid)"/>
+  <rect x="21" y="24" width="29" height="3" rx="1.5" fill="#D3B8FF"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="20" y="58" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.55">Engineering agents</text>
+    <text x="21" y="86" fill="#E3EBFA" font-size="16" font-weight="500">Reproduce, test, implement, review</text>
+    <text x="21" y="116" fill="#D3B8FF" font-size="15" font-weight="600">Built for WordPress plugin teams</text>
+  </g>
+  <rect x="311" y="38" width="77" height="77" rx="17" fill="#302647" stroke="#D3B8FF" stroke-opacity=".55"/>
+  <g class="card-icon" stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M350 58v12m0 0-17 16m17-16 17 16" fill="none" stroke-width="2.1"/>
+      <rect x="342" y="49" width="16" height="17" rx="4" fill="#302647" stroke-width="2.1"/>
+      <rect x="324" y="83" width="17" height="16" rx="4" fill="#302647" stroke-width="2.1"/>
+      <rect x="359" y="83" width="17" height="16" rx="4" fill="#302647" stroke-width="2.1"/>
+  </g>
+</svg>

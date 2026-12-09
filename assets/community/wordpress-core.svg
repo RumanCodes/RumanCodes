@@ -1,16 +1,5 @@
-<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 100" width="408" height="100" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 100" width="408" height="100" role="img" aria-labelledby="title">
   <title id="title">WordPress 7.2 release contributor</title>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      :root:target .link-arrow {
-        animation: point 1s ease-in-out .32s;
-      }
-    }
-
-    @keyframes point {
-      50% { transform: translateX(5px); }
-    }
-  </style>
   <rect x="2" y="4" width="404" height="92" rx="14" fill="#17253D" stroke="#83DEC6" stroke-opacity=".5"/>
   <rect x="12" y="14" width="112" height="72" rx="9" fill="#22434C"/>
   <path d="M138 23v54" stroke="#83DEC6" stroke-opacity=".32"/>
@@ -19,5 +8,5 @@
     <text x="153" y="46" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.4">WordPress Core</text>
     <text x="154" y="71" fill="#CCE0ED" font-size="17">Release contributor</text>
   </g>
-  <path class="link-arrow" d="M371 50h15m-6-6 6 6-6 6" fill="none" stroke="#A7ECDB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M371 50h15m-6-6 6 6-6 6" fill="none" stroke="#A7ECDB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

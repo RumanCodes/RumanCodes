@@ -1,18 +1,5 @@
-<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
   <title id="title">Support automation</title>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      :root:target .card-icon {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: accent 1.35s ease-in-out .2s;
-      }
-    }
-
-    @keyframes accent {
-      50% { stroke: #D3FFF9; transform: rotate(-9deg) translateY(-2px); }
-    }
-  </style>
   <defs>
     <linearGradient id="surface">
       <stop stop-color="#142139"/>
@@ -31,7 +18,7 @@
     <text x="21" y="116" fill="#86E8D9" font-size="15" font-weight="600">WPManageNinja · FluentCart</text>
   </g>
   <rect x="311" y="38" width="77" height="77" rx="17" fill="#183442" stroke="#86E8D9" stroke-opacity=".55"/>
-  <g class="card-icon" stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M330 82v-8a20 20 0 0 1 40 0v8m0 1-5 9h-11" fill="none" stroke-width="2.4"/>
       <rect x="325" y="74" width="10" height="17" rx="4" fill="#183442" stroke-width="2.1"/>
       <rect x="365" y="74" width="10" height="17" rx="4" fill="#183442" stroke-width="2.1"/>

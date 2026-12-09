@@ -1,26 +1,5 @@
-<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
   <title id="title">Transfer Press</title>
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      :root:target .card-icon {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: accent 1.35s ease-in-out .35s;
-      }
-
-      :root:target .link-arrow {
-        animation: point .85s ease-in-out .72s;
-      }
-    }
-
-    @keyframes accent {
-      50% { stroke: #E4EFFF; transform: translateX(5px); }
-    }
-
-    @keyframes point {
-      50% { transform: translateX(4px); }
-    }
-  </style>
   <defs>
     <linearGradient id="surface">
       <stop stop-color="#142139"/>
@@ -39,8 +18,8 @@
     <text x="21" y="116" fill="#A6C6FF" font-size="15" font-weight="600">PHP · WordPress · Vue</text>
   </g>
   <rect x="311" y="38" width="77" height="77" rx="17" fill="#203858" stroke="#A6C6FF" stroke-opacity=".55"/>
-  <path class="link-arrow" stroke="#A6C6FF" stroke-linecap="round" stroke-linejoin="round" d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
-  <g class="card-icon" stroke="#A6C6FF" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#A6C6FF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
       <path d="M329 68h41m-9-9 9 9-9 9m10 10h-41m9-9-9 9 9 9" fill="none" stroke-width="2.6"/>
   </g>
 </svg>

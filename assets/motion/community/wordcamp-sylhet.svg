@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 100" width="408" height="100" role="img" aria-labelledby="title">
+  <title id="title">WordCamp Sylhet 2026 organizer</title>
+  <style>
+    .link-arrow {
+      animation: point 6.5s ease-in-out .54s infinite;
+    }
+
+    @keyframes point {
+      0%, 16%, 100% { transform: none; }
+      8% { transform: translateX(6px); }
+    }
+  </style>
+  <rect x="2" y="4" width="404" height="92" rx="14" fill="#211F3A" stroke="#C6A8F7" stroke-opacity=".5"/>
+  <rect x="12" y="14" width="112" height="72" rx="9" fill="#3C3159"/>
+  <path d="M138 23v54" stroke="#C6A8F7" stroke-opacity=".32"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="68" y="64" text-anchor="middle" fill="#EDDFFF" font-size="39" font-weight="700" letter-spacing="-1.1">2026</text>
+    <text x="153" y="46" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.4">WordCamp Sylhet</text>
+    <text x="154" y="71" fill="#E1D7F7" font-size="17">Event organizer</text>
+  </g>
+  <path class="link-arrow" d="M371 50h15m-6-6 6 6-6 6" fill="none" stroke="#DCC6FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

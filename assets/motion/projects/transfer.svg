@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+  <title id="title">Transfer Press</title>
+  <style>
+    .card-icon {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: accent 6.5s ease-in-out .35s infinite;
+    }
+
+    .link-arrow {
+      animation: point 6.5s ease-in-out .72s infinite;
+    }
+
+    @keyframes accent {
+      0%, 20%, 100% { transform: none; }
+      10% { transform: translateX(5px); }
+    }
+
+    @keyframes point {
+      0%, 14%, 100% { transform: none; }
+      7% { transform: translateX(4px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#203858"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#A6C6FF" stroke-opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="4" width="404" height="140" rx="15" fill="url(#surface)" stroke="#A6C6FF" stroke-opacity=".54"/>
+  <path d="M284 22h99v106h-99z" fill="url(#grid)"/>
+  <rect x="21" y="24" width="29" height="3" rx="1.5" fill="#A6C6FF"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="20" y="58" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.55">Transfer Press</text>
+    <text x="21" y="86" fill="#E3EBFA" font-size="16" font-weight="500">Move plugins between sites</text>
+    <text x="21" y="116" fill="#A6C6FF" font-size="15" font-weight="600">PHP · WordPress · Vue</text>
+  </g>
+  <rect x="311" y="38" width="77" height="77" rx="17" fill="#203858" stroke="#A6C6FF" stroke-opacity=".55"/>
+  <path class="link-arrow" stroke="#A6C6FF" stroke-linecap="round" stroke-linejoin="round" d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
+  <g class="card-icon" stroke="#A6C6FF" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M329 68h41m-9-9 9 9-9 9m10 10h-41m9-9-9 9 9 9" fill="none" stroke-width="2.6"/>
+  </g>
+</svg>
