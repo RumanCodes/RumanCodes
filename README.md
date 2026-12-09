@@ -58,6 +58,6 @@ I built `support-engineer-agent`, whose drafts go through human review. I lead `
 
 ## Let’s connect
 
-Based in **Sylhet, Bangladesh**. Open to collaborating on WordPress products and developer tools.
+Based in **Sylhet, Bangladesh**. Open to Help on WordPress products and developer tools.
 
 [Email](mailto:algorithmsunlocks@gmail.com) · [WordPress.org](https://profiles.wordpress.org/algorithmsunlocks/) · [Support forums](https://wordpress.org/support/topic/show-snippet-ids-in-the-dashboard/#post-19081795) · [More on GitHub](https://github.com/RumanCodes?tab=repositories)
