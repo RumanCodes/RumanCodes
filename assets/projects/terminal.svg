@@ -1,4 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="28" height="28">
-  <rect x=".5" y=".5" width="27" height="27" rx="6" fill="#221E3D" stroke="#7E6CB1"/>
-  <path d="m7 9 5 4-5 4m8 0h6" fill="none" stroke="#CBBAFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+  <title id="title">Claude Code Optimizer Pro</title>
+  <defs>
+    <linearGradient id="surface">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#302647"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#D3B8FF" stroke-opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="4" width="404" height="140" rx="15" fill="url(#surface)" stroke="#D3B8FF" stroke-opacity=".54"/>
+  <path d="M284 22h99v106h-99z" fill="url(#grid)"/>
+  <rect x="21" y="24" width="29" height="3" rx="1.5" fill="#D3B8FF"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="20" y="58" fill="#F4F7FF" font-size="21" font-weight="700" letter-spacing="-.45">Claude Code Optimizer Pro</text>
+    <text x="21" y="86" fill="#E3EBFA" font-size="16" font-weight="500">Measure and trim AI context</text>
+    <text x="21" y="116" fill="#D3B8FF" font-size="15" font-weight="600">JavaScript · Node.js · npm</text>
+  </g>
+  <rect x="311" y="38" width="77" height="77" rx="17" fill="#302647" stroke="#D3B8FF" stroke-opacity=".55"/>
+  <g stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
+      <path d="m331 65 12 11-12 11m20 0h17" fill="none" stroke-width="2.6"/>
+  </g>
 </svg>

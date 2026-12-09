@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+  <title id="title">Viral Feed</title>
+  <defs>
+    <linearGradient id="surface">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#183442"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#86E8D9" stroke-opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="4" width="404" height="140" rx="15" fill="url(#surface)" stroke="#86E8D9" stroke-opacity=".54"/>
+  <path d="M284 22h99v106h-99z" fill="url(#grid)"/>
+  <rect x="21" y="24" width="29" height="3" rx="1.5" fill="#86E8D9"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="20" y="58" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.55">Viral Feed</text>
+    <text x="21" y="86" fill="#E3EBFA" font-size="16" font-weight="500">Browse high-engagement posts</text>
+    <text x="21" y="116" fill="#86E8D9" font-size="15" font-weight="600">Node.js · Express · Facebook Graph API</text>
+  </g>
+  <rect x="311" y="38" width="77" height="77" rx="17" fill="#183442" stroke="#86E8D9" stroke-opacity=".55"/>
+  <g stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
+      <path d="M329 96h43m-41-12 11-14 10 6 16-18" fill="none" stroke-width="2.4"/>
+      <circle cx="342" cy="70" r="3" fill="#183442" stroke-width="1.8"/>
+      <circle cx="368" cy="58" r="3" fill="#183442" stroke-width="1.8"/>
+  </g>
+</svg>

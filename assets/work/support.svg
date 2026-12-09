@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+  <title id="title">Support automation</title>
+  <defs>
+    <linearGradient id="surface">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#183442"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0v12" fill="none" stroke="#86E8D9" stroke-opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="4" width="404" height="140" rx="15" fill="url(#surface)" stroke="#86E8D9" stroke-opacity=".54"/>
+  <path d="M284 22h99v106h-99z" fill="url(#grid)"/>
+  <rect x="21" y="24" width="29" height="3" rx="1.5" fill="#86E8D9"/>
+  <g font-family="'Avenir Next', 'Segoe UI', Arial, sans-serif">
+    <text x="20" y="58" fill="#F4F7FF" font-size="24" font-weight="700" letter-spacing="-.55">Support automation</text>
+    <text x="21" y="86" fill="#E3EBFA" font-size="16" font-weight="500">Investigate issues and draft replies</text>
+    <text x="21" y="116" fill="#86E8D9" font-size="15" font-weight="600">WPManageNinja · FluentCart</text>
+  </g>
+  <rect x="311" y="38" width="77" height="77" rx="17" fill="#183442" stroke="#86E8D9" stroke-opacity=".55"/>
+  <g stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M330 82v-8a20 20 0 0 1 40 0v8m0 1-5 9h-11" fill="none" stroke-width="2.4"/>
+      <rect x="325" y="74" width="10" height="17" rx="4" fill="#183442" stroke-width="2.1"/>
+      <rect x="365" y="74" width="10" height="17" rx="4" fill="#183442" stroke-width="2.1"/>
+      <path d="M340 74h6m8 0h6" stroke-width="2"/>
+  </g>
+</svg>
