@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
   <title id="title">Engineering agents</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      :root:target .card-icon {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: accent 1.35s ease-in-out .34s;
+      }
+    }
+
+    @keyframes accent {
+      50% { stroke: #F2E4FF; transform: translateY(-3px) scale(1.13); }
+    }
+  </style>
   <defs>
     <linearGradient id="surface">
       <stop stop-color="#142139"/>
@@ -18,7 +31,7 @@
     <text x="21" y="116" fill="#D3B8FF" font-size="15" font-weight="600">Built for WordPress plugin teams</text>
   </g>
   <rect x="311" y="38" width="77" height="77" rx="17" fill="#302647" stroke="#D3B8FF" stroke-opacity=".55"/>
-  <g stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round">
+  <g class="card-icon" stroke="#D3B8FF" stroke-linecap="round" stroke-linejoin="round">
       <path d="M350 58v12m0 0-17 16m17-16 17 16" fill="none" stroke-width="2.1"/>
       <rect x="342" y="49" width="16" height="17" rx="4" fill="#302647" stroke-width="2.1"/>
       <rect x="324" y="83" width="17" height="16" rx="4" fill="#302647" stroke-width="2.1"/>

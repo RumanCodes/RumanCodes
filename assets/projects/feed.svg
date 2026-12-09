@@ -1,5 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
+<svg id="motion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 148" width="408" height="148" role="img" aria-labelledby="title">
   <title id="title">Viral Feed</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      :root:target .card-icon {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: accent 1.35s ease-in-out .46s;
+      }
+
+      :root:target .link-arrow {
+        animation: point .85s ease-in-out .72s;
+      }
+    }
+
+    @keyframes accent {
+      50% { stroke: #D3FFF9; transform: translateY(-3px) scale(1.11); }
+    }
+
+    @keyframes point {
+      50% { transform: translateX(4px); }
+    }
+  </style>
   <defs>
     <linearGradient id="surface">
       <stop stop-color="#142139"/>
@@ -18,8 +39,8 @@
     <text x="21" y="116" fill="#86E8D9" font-size="15" font-weight="600">Node.js · Express · Facebook Graph API</text>
   </g>
   <rect x="311" y="38" width="77" height="77" rx="17" fill="#183442" stroke="#86E8D9" stroke-opacity=".55"/>
-  <g stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
+  <path class="link-arrow" stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round" d="M368 22h12m-5-5 5 5-5 5" fill="none" stroke-width="1.4"/>
+  <g class="card-icon" stroke="#86E8D9" stroke-linecap="round" stroke-linejoin="round">
       <path d="M329 96h43m-41-12 11-14 10 6 16-18" fill="none" stroke-width="2.4"/>
       <circle cx="342" cy="70" r="3" fill="#183442" stroke-width="1.8"/>
       <circle cx="368" cy="58" r="3" fill="#183442" stroke-width="1.8"/>
