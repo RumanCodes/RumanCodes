@@ -1,95 +1,60 @@
-<div align="center">
-
 # Ruman Ahmed
 
-**Software Developer** · **Technical Support Engineer** · **WordPress Ecosystem Builder** · **AI Automation Engineer**
+**Software Engineer · WordPress & Developer Tools**
 
-<img src="https://komarev.com/ghpvc/?username=RumanCodes&style=flat-square&color=0e7490" alt="Profile views" height="20"/>
-<img src="https://img.shields.io/github/followers/RumanCodes?style=flat&color=2563eb" alt="Followers" height="20"/>
-<img src="https://img.shields.io/badge/Public%20Repos-60%2B-16a34a?style=flat" alt="Public repositories" height="20"/>
+I build WordPress plugins, integrations, and tools for developers and support teams. My background in technical support shapes how I work. I reproduce the issue, trace it through the code, and verify the fix.
 
-<p align="center">
-  I build practical products that make workflows faster, cleaner, and easier to maintain.
-</p>
+[Open-source work](#open-source-contributions) · [Projects](#selected-projects) · [Contact](#lets-connect)
 
-</div>
+![A support report becomes a code change and then a verified fix.](assets/hero.svg)
 
----
+## Open-source contributions
 
-I am a developer focused on shipping reliable tools for real business use, especially in the WordPress ecosystem. My background in technical support helps me design software that is not only functional, but also easy to adopt, debug, and scale.
+At **WPManageNinja**, I work on WordPress plugins and help users troubleshoot them.
 
-- Building and maintaining WordPress plugins and platform integrations.
-- Designing automation-first workflows for support and operations teams.
-- Contributing to PHP and JavaScript codebases with a strong focus on usability.
-- Growing into broader architecture work with Node.js and Vue.
+- **FluentSMTP** — Added SendGrid EU-region support and preserved HTML and multipart messages sent through the Mailgun API. [SendGrid PR](https://github.com/WPManageNinja/fluent-smtp/pull/481) · [Mailgun PR](https://github.com/WPManageNinja/fluent-smtp/pull/482)
+- **FluentSecurity** — Made signup verification emails editable in the WordPress admin and added unit tests for the customization. [Email editor PR](https://github.com/WPManageNinja/fluent-security/pull/149)
+- **FluentSnippets** — Corrected right-to-left layout in the code editor. [RTL editor PR](https://github.com/WPManageNinja/easy-code-manager/pull/46)
+- **WordPress Core** — Credited on WordPress 6.3. I also submitted PHPUnit coverage for how the plugin installer handles unmet dependencies. [Core credits](https://profiles.wordpress.org/algorithmsunlocks/) · [Test proposal](https://github.com/WordPress/wordpress-develop/pull/13921)
+- **EmDash** — Fixed the mobile navbar overlap in the Astro blog templates. [Navbar PR](https://github.com/emdash-cms/emdash/pull/683)
 
-## Core Stack
+I also answer questions on the [WordPress.org support forums](https://wordpress.org/support/topic/show-snippet-ids-in-the-dashboard/#post-19081795) and helped organize [WordCamp Sylhet 2024](https://sylhet.wordcamp.org/2024/organizers/).
 
-### Languages and Frameworks
+## Selected projects
 
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40"/><br/>PHP</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/><br/>JavaScript</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/><br/>Node.js</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="40" height="40"/><br/>Vue.js</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40" height="40"/><br/>Laravel</td>
-  </tr>
-</table>
+### <img src="assets/projects/transfer.svg" width="28" height="28" align="middle" alt=""> Transfer Press
 
-### Platforms and Tools
+I develop this WordPress plugin for moving plugins between sites. It exports installed plugins as ZIP files and imports them from the WordPress dashboard.
 
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" width="40" height="40"/><br/>WordPress</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/><br/>MySQL</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/><br/>Git</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" width="40" height="40"/><br/>Composer</td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" height="40"/><br/>Vite</td>
-  </tr>
-</table>
+**PHP · WordPress · Vue** · [Plugin directory](https://wordpress.org/plugins/transfer-press/) · [Public source](https://plugins.svn.wordpress.org/transfer-press/trunk/)
 
-## Public Repositories
+### <img src="assets/projects/snippets.svg" width="28" height="28" align="middle" alt=""> Support Snippet Manager
 
-Public repositories and contribution direction:
+I built a Chrome extension for reusable support replies. It stores snippets locally and can copy a reply or insert it into the active text field.
 
-| Repository | What it demonstrates | Stack |
-| --- | --- | --- |
-| [emdash](https://github.com/RumanCodes/emdash) | Full-stack CMS contribution and modern TypeScript architecture (Astro-based CMS fork work). | TypeScript |
-| [fluent-secuerty](https://github.com/WPManageNinja/fluent-security) | Security-focused WordPress plugin development and maintenance. | PHP, Vue.js, WordPress |
-| [easy-code-manager](https://github.com/RumanCodes/easy-code-manager) | Performance-oriented snippet and code management workflows for WordPress users. | PHP, Vue.js, WordPress |
-| [wpordpress-develop](https://github.com/RumanCodes/wordpress-develop) | This repository is just a mirror of the WordPress subversion repository. | PHP, WordPress |
-| [fluent-smtp](https://github.com/WPManageNinja/fluent-smtp) | WordPress SMTP & Email Service API connection Plugin | PHP, Vue.js, WordPress |
-| [snippet-manager-browser-extension](https://github.com/RumanCodes/snippet-manager-browser-extension) | Developer productivity tooling beyond CMS boundaries. | JavaScript |
-| [fluentforms-paytails](https://github.com/Suite-Press/fluentforms-paytails) | Payments analytics dashboards | PHP, WordPress, Vue.js |
-| [transfer-press](https://github.com/Suite-Press/transfer-press) | The Ultimate WordPress Plugin Downloader, Importer & Exporter | PHP, WordPress, Vue.js |
-| [file-size-pretty](https://github.com/suitepress/file-size-pretty) | NPM package | JavaScript |
-| [wp-plugin-init](https://github.com/Suite-Press/wp-plugin-init) | NPM package for WP Plugins creation framework | JavaScript |
+**JavaScript · Chrome Manifest V3** · [Source](https://github.com/RumanCodes/snippet-manager-browser-extension) · [Setup](https://github.com/RumanCodes/snippet-manager-browser-extension/blob/master/QUICK_START.md)
 
-## What I Care About in Software
+### <img src="assets/projects/terminal.svg" width="28" height="28" align="middle" alt=""> Claude Code Optimizer Pro
 
-- Clear UX for users.
-- Safe defaults and maintainable internals.
-- Good diagnostics and faster troubleshooting loops.
-- Real-world performance over flashy complexity.
+I develop and publish `cco`, a Node.js CLI for setting up Claude Code project configuration, measuring context size, and trimming generated context files.
 
-## GitHub Stats
+**JavaScript · Node.js · npm** · [Source](https://github.com/RumanCodes/claude-code-optimizer-pro) · [Installation](https://github.com/RumanCodes/claude-code-optimizer-pro#version-and-install)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=RumanCodes&theme=transparent&hide_border=true" alt="GitHub streak" />
-  <img src="https://github-profile-trophy.vercel.app/?username=RumanCodes&theme=transparent&no-frame=true&margin-w=10&margin-h=10&column=4" alt="GitHub trophy" />
-</div>
+### <img src="assets/projects/workforce.svg" width="28" height="28" align="middle" alt=""> GitHub Workforce
 
-## Contact
+I built a full-stack prototype that turns GitHub team activity into a 3D office. The walkthrough uses simulated data to show the contribution feed and team boards.
 
-<p align="center">
-  <a href="mailto:algorithmsunlocks@gmail.com"><img src="https://img.shields.io/badge/Email-algorithmsunlocks@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ruman-ahmed-38132a26b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://suitepress.org/me"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=about.me&logoColor=white" /></a>
-</p>
+**TypeScript · Next.js · Three.js · NestJS · PostgreSQL** · [Source](https://github.com/RumanCodes/3D-github-workforce) · [Demo walkthrough](https://github.com/RumanCodes/3D-github-workforce#watch-the-demo)
 
-<p align="center">
-  <strong>Open to collaboration on WordPress products, AI automation workflows, and developer tooling.</strong>
-</p>
+I also develop [Payment Analytics for Fluent Forms](https://wordpress.org/plugins/ppa-for-fluentforms/), a WordPress add-on for reviewing form payments and revenue. [Public source](https://plugins.svn.wordpress.org/ppa-for-fluentforms/trunk/)
 
+## Engineering toolkit
 
+- **WordPress development** — PHP, WordPress hooks and REST APIs, Composer, MySQL, and PHPUnit.
+- **Web and developer tools** — JavaScript, Vue, and Vite for plugin admin interfaces. TypeScript and Node.js for full-stack prototypes, CLIs, and AI-assisted development workflows.
+
+## Let’s connect
+
+I’m based in **Sylhet, Bangladesh** and open to collaborating on WordPress products, developer tools, and technical support workflows.
+
+[Email](mailto:algorithmsunlocks@gmail.com) · [WordPress.org](https://profiles.wordpress.org/algorithmsunlocks/) · [More on GitHub](https://github.com/RumanCodes?tab=repositories)
