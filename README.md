@@ -45,19 +45,25 @@ I built `support-engineer-agent`, whose drafts go through human review. I lead `
 
 ## Open source and community
 
-- **WordPress Core contributor** · [7.2](https://wordpress.org/news/2026/12/vince/) · [6.3](https://profiles.wordpress.org/algorithmsunlocks/)
-- **WordCamp Sylhet organizer** · [2026](https://sylhet.wordcamp.org/2026/organizers/) · [2024](https://sylhet.wordcamp.org/2024/organizers/)
+<p>
+  <a href="https://wordpress.org/news/2026/12/vince/"><img src="assets/community/wordpress-core.svg" width="408" alt="WordPress Core 7.2 release contributor. View the release credits."></a>
+  <a href="https://sylhet.wordcamp.org/2026/organizers/"><img src="assets/community/wordcamp-sylhet.svg" width="408" alt="WordCamp Sylhet 2026 organizer. View the organizing team."></a>
+</p>
 
-**Selected contributions**
+[WordPress 6.3 credit](https://profiles.wordpress.org/algorithmsunlocks/) · [WordCamp Sylhet 2024 organizer](https://sylhet.wordcamp.org/2024/organizers/) · [WordPress.org support](https://wordpress.org/support/topic/show-snippet-ids-in-the-dashboard/#post-19081795)
 
-- FluentSMTP · [SendGrid EU routing](https://github.com/WPManageNinja/fluent-smtp/pull/481) and [Mailgun multipart email](https://github.com/WPManageNinja/fluent-smtp/pull/482)
-- FluentSecurity · [Signup email editing and tests](https://github.com/WPManageNinja/fluent-security/pull/149)
-- FluentSnippets · [Editor formatting in right-to-left languages](https://github.com/WPManageNinja/easy-code-manager/pull/46)
-- WordPress Core · [Proposed plugin installer regression tests](https://github.com/WordPress/wordpress-develop/pull/13921)
-- EmDash · [Mobile navbar fix](https://github.com/emdash-cms/emdash/pull/683)
+### Selected upstream work
+
+| Project | Contribution |
+| :--- | :--- |
+| FluentSMTP | [SendGrid EU routing](https://github.com/WPManageNinja/fluent-smtp/pull/481) · [Mailgun multipart email](https://github.com/WPManageNinja/fluent-smtp/pull/482) |
+| FluentSecurity | [Signup email editing and tests](https://github.com/WPManageNinja/fluent-security/pull/149) |
+| FluentSnippets | [Right-to-left editor formatting](https://github.com/WPManageNinja/easy-code-manager/pull/46) |
+| WordPress Core | [Proposed installer regression tests](https://github.com/WordPress/wordpress-develop/pull/13921) |
+| EmDash | [Mobile navbar fix](https://github.com/emdash-cms/emdash/pull/683) |
 
 ## Let’s connect
 
 Based in **Sylhet, Bangladesh**. Open to Help on WordPress products and developer tools.
 
-[Email](mailto:algorithmsunlocks@gmail.com) · [WordPress.org](https://profiles.wordpress.org/algorithmsunlocks/) · [Support forums](https://wordpress.org/support/topic/show-snippet-ids-in-the-dashboard/#post-19081795) · [More on GitHub](https://github.com/RumanCodes?tab=repositories)
+[Email](mailto:algorithmsunlocks@gmail.com) · [WordPress.org](https://profiles.wordpress.org/algorithmsunlocks/) · [More on GitHub](https://github.com/RumanCodes?tab=repositories)
